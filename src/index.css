@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+/* Theme: gradient change korte hole SHUDHU --brand-gradient er value ta bodlan */
+:root {
+  --brand-gradient: linear-gradient(90deg, #ff5a1f, #db1f77, #7c3aed);
+}
+
+@theme {
+  --font-sans: "Figtree", sans-serif;
+  --font-heading: "Inter", sans-serif;
+}
+
+/* Lekhar upor gradient (brand name, heading) */
+@utility text-gradient {
+  background-image: var(--brand-gradient);
+  background-clip: text;
+  color: transparent;
+}
+
+/* Button ba box er background e gradient */
+@utility bg-gradient-brand {
+  background-image: var(--brand-gradient);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Sticky navbar er niche jeno section dhaka na pore */
+section[id],
+aside[id],
+div[id] {
+  scroll-margin-top: 96px;
+}
+
+body {
+  background: white;
+  color: #0f172a;
+  font-family: var(--font-sans);
+}
+
+button {
+  cursor: pointer;
+}
